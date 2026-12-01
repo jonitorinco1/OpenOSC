@@ -76,7 +76,10 @@
         "palette_paper": "Carta",
         "statistic_minimum": "MIN",
         "statistic_maximum": "MAX",
-        "statistic_average": "MED",
+        "statistic_average": {
+            "full": "MEDIA",
+            "short": "MED"
+        },
         "meter_range": "Portata {value}",
         "meter_range_unavailable": {
             "full": "Portata non disponibile",
@@ -111,7 +114,7 @@
         },
         "trend_no_value": "nessun valore",
         "trend_no_data": "nessun dato",
-        "trend_average_at": "{time}  med {value}",
+        "trend_average_at": "{time}  media {value}",
         "trend_minimum_maximum": "min {low}  max {high}",
         "session_log_title": {
             "full": "REGISTRO DI SESSIONE",
@@ -142,8 +145,8 @@
             "short": "Record a ogni uscita dalla banda"
         },
         "log_notice_interval": {
-            "full": "Una riga a ogni intervallo: min, max, med",
-            "short": "Riga per intervallo: min, max, med"
+            "full": "Una riga a ogni intervallo: min, max, media",
+            "short": "Riga per intervallo: min, max, media"
         },
         "log_recording_time": "REC {time}",
         "log_saving_time": "Salvataggio {time}",
@@ -193,12 +196,12 @@
         },
         "settings_left_key_in_menus": {
             "full": "Tasto sinistro nei menu",
-            "short": "Sinistra nei menu"
+            "short": "Tasto sx nei menu"
         },
         "settings_swap_ch1_ch2": "Scambia CH1/CH2",
         "settings_scope_shortcuts": {
             "full": "Scorciatoie oscilloscopio",
-            "short": "Scorciatoie scope"
+            "short": "Scorciatoie osc."
         },
         "settings_generator_layout": {
             "full": "Disposizione generatore",
@@ -292,7 +295,7 @@
             "full": "Calibrazione oscilloscopio",
             "short": "Calibrazione"
         },
-        "settings_run_mode": "Modo di clock",
+        "settings_run_mode": "Modalità di clock",
         "settings_record_memory": {
             "full": "Memoria di registrazione",
             "short": "Mem. registrazione"
@@ -358,7 +361,7 @@
         },
         "settings_use_factory_zero": {
             "full": "Usa zero di fabbrica",
-            "short": "Zero di fabbrica"
+            "short": "Usa zero fabbr."
         },
         "settings_channel": "Canale",
         "settings_v_div": "V/div",
@@ -393,14 +396,14 @@
         },
         "settings_use_factory_gain": {
             "full": "Usa guadagno di fabbrica",
-            "short": "Guad. di fabbrica"
+            "short": "Usa guad. fabbr."
         },
         "settings_offset": "Offset",
         "settings_in_force": "Attivo",
         "settings_saved": "Salvato",
         "settings_save": "Salva",
         "settings_reset_to_factory": {
-            "full": "Ripristina di fabbrica",
+            "full": "Ripristina valori di fabbrica",
             "short": "Valori fabbrica"
         },
         "page_settings": "IMPOSTAZIONI",
@@ -459,8 +462,8 @@
         "interleave_auto_ch1": "Auto: CH1, 10/25 ns",
         "interleave_on_alone": "On: solo CH1",
         "auto_key_quick": {
-            "full": "Rapido: tocco imposta",
-            "short": "Rapido: tocco"
+            "full": "Rapido: pressione breve imposta",
+            "short": "Rapido: press. breve"
         },
         "auto_key_classic": {
             "full": "Classico: pressione lunga imposta",
@@ -478,7 +481,7 @@
         "shortcut_measurements": "Misure",
         "shortcut_acquisition": "Acquisizione",
         "usb_auto_only": "Auto (solo {mhz} MHz)",
-        "usb_enabled_only": "Attivo (solo {mhz} MHz)",
+        "usb_enabled_only": "Attivato (solo {mhz} MHz)",
         "disabled": "Disattivato",
         "enabled": "Attivato",
         "auto": "Auto",
@@ -495,12 +498,12 @@
         "interleave_wait_roll": "Roll",
         "interleave_wait_generator_dac": "DAC gen.",
         "interleave_wait_trial": "prova",
-        "interleave_wait_run_mode": "modo di clock",
+        "interleave_wait_run_mode": "modalità di clock",
         "measuring": "Misura in corso...",
         "not_measured": "Non misurato",
         "adc_codes": "{value} codici",
-        "usb_off_at": "{mode}, inattivo a {mhz}",
-        "usb_off_on_hsi": "{mode}, inattivo su HSI",
+        "usb_off_at": "{mode}, disattivato a {mhz}",
+        "usb_off_on_hsi": "{mode}, disattivato su HSI",
         "theme_built_in": "Tema: integrato",
         "theme_custom": "Tema: JSON personalizzato",
         "header_performance": {
@@ -564,11 +567,11 @@
         },
         "gain_span_codes_under": "{codes} codici (meno di 40)",
         "gain_span_codes_over": "{codes} codici (oltre 110)",
-        "trend_average_at_overload": "{time}  med {value}  OL",
+        "trend_average_at_overload": "{time}  media {value}  OL",
         "msg_low_battery_power_off_in_20_seconds": "Batteria scarica: spegnimento tra 20 secondi",
         "msg_idle_power_off_in_20_seconds": "Inattività: spegnimento tra 20 secondi",
         "msg_screenshot_usb_screen_transfer_in_progress": "Schermata: trasferimento schermo USB in corso",
-        "msg_screenshot_acquisition_busy": "Schermata: acquisizione occupata",
+        "msg_screenshot_acquisition_busy": "Schermata: acquisizione in corso",
         "msg_bad_settings_archived_backup_copy_restored": "Impostazioni errate archiviate; copia di backup ripristinata",
         "msg_bad_settings_archived_defaults_written": "Impostazioni errate archiviate; valori predefiniti scritti",
         "msg_settings_restored_from_a_backup_copy": "Impostazioni ripristinate da una copia di backup",
@@ -606,7 +609,7 @@
         "msg_delete_selected_waveform": "Elimina la forma d'onda selezionata",
         "msg_delete": "Elimina",
         "msg_stop": "Ferma",
-        "msg_finish_screenshot_first": "Termina prima la schermata",
+        "msg_finish_screenshot_first": "Attendi la fine della schermata",
         "msg_image_usb_screen_transfer_in_progress": {
             "full": "Immagine: trasferimento schermata USB in corso",
             "short": "Immagine: trasf. schermata USB"
@@ -617,9 +620,9 @@
         "msg_delete_selected_image": "Elimina l'immagine selezionata",
         "msg_cursors_need_a_y_t_or_fft": "I cursori richiedono la vista Y-T o FFT",
         "msg_cannot_arm_single_capture": "Impossibile armare l'acquisizione singola",
-        "msg_cannot_start_waveform_save": "Impossibile salvare la forma d'onda",
+        "msg_cannot_start_waveform_save": "Impossibile avviare il salvataggio della forma d'onda",
         "msg_saving_waveform": "Salvataggio forma d'onda...",
-        "msg_factory_calibration_unavailable_defaults": "Calibrazione di fabbrica non disponibile\nLe letture usano valori approssimati",
+        "msg_factory_calibration_unavailable_defaults": "Calibrazione di fabbrica non disponibile\nLe letture dell'oscilloscopio usano valori predefiniti approssimativi",
         "msg_gen_on_dac_scope_max_sample_rate": {
             "full": "GEN su DAC: frequenza di campionamento max dell'oscilloscopio /2 durante l'uso",
             "short": "GEN su DAC: campionamento max /2 durante l'uso"
@@ -635,7 +638,7 @@
         "msg_exit": "Esci",
         "msg_bode": "Bode",
         "msg_protocol": "Protocollo",
-        "msg_jump": "Salta",
+        "msg_jump": "Vai a",
         "msg_hold_only": "Solo HOLD",
         "msg_too_many_rows_longer_interval_or_shorter": {
             "full": "Troppe righe: aumenta l'intervallo o riduci la durata",
@@ -656,8 +659,8 @@
         "msg_delete_selected_session": "Elimina la sessione selezionata",
         "msg_open": "Apri",
         "msg_zoom": "Zoom",
-        "msg_in": "Avvicina",
-        "msg_out": "Allontana",
+        "msg_in": "Ingrandisci",
+        "msg_out": "Riduci",
         "msg_all": "Tutto",
         "msg_list": "Elenco",
         "msg_factory_calibration_unavailable": "Calibrazione di fabbrica non disponibile",
@@ -695,7 +698,7 @@
             "short": "Offset in uso per nuovi record (non salvato)"
         },
         "msg_interleave_offset_saved": "Offset di interleave salvato",
-        "msg_saved_interleave_offset_in_force": "Offset di interleave salvato in uso",
+        "msg_saved_interleave_offset_in_force": "In uso l'offset di interleave salvato",
         "msg_factory_interleave_offset_saved": "Offset di interleave di fabbrica salvato",
         "msg_no_interleaved_capture_on_this_model": "Questo modello non ha acquisizione interleave",
         "msg_offset_outside_16_codes": "Offset oltre +-16 codici",
@@ -705,7 +708,7 @@
         "msg_unsupported_sample_rate": "Frequenza di campionamento non supportata",
         "msg_unsupported_output_frequency": "Frequenza di uscita non supportata",
         "msg_range_command_busy": "Comando di portata occupato",
-        "msg_rel_needs_a_valid_current_reading": "REL richiede una lettura corrente valida",
+        "msg_rel_needs_a_valid_current_reading": "REL richiede una lettura attuale valida",
         "msg_release_hold_to_change_function": "Rilascia HOLD per cambiare funzione",
         "msg_trend_longest_window": "Finestra di andamento massima",
         "msg_trend_shortest_window": "Finestra di andamento minima",
@@ -736,7 +739,7 @@
         },
         "msg_detect_baud_check_the_source_and_scale": "Rileva baud: controlla sorgente e scala",
         "msg_raw_unavailable_jump_needs_the_decoded_record": {
-            "full": "RAW NON DISPONIBILE: Salta richiede il record decodificato in HOLD",
+            "full": "RAW NON DISPONIBILE: Vai a richiede il record decodificato in HOLD",
             "short": "RAW NON DISPONIBILE: serve il record in HOLD"
         },
         "msg_cannot_retain_hold_frame_release_usb_waveform": {
@@ -797,7 +800,7 @@
         },
         "msg_needs_ch1_alone_at_10_25_ns": "Richiede CH1 da solo a 10/25 ns, senza Roll/GEN",
         "msg_measuring_interleave_offset": "Misura dell'offset di interleave...",
-        "msg_needs_interleave_active_and_trigger_auto": "Richiede interleave attivo e trigger Auto",
+        "msg_needs_interleave_active_and_trigger_auto": "Richiede Interleave attivo e trigger Auto",
         "msg_no_interleave_offset_on_this_model": "Questo modello non ha offset di interleave",
         "msg_finish_hold_calibration_or_recording_first": {
             "full": "Termina prima HOLD, calibrazione o registrazione",
@@ -920,13 +923,19 @@
             "short": "Riavvio rifiutato: impostazioni non salvate"
         },
         "msg_restart_refused_storage_not_finished_power_off": {
-            "full": "Riavvio rifiutato: memoria non completata; spegni o usa Recovery",
-            "short": "Riavvio rifiutato: memoria non completata"
+            "full": "Riavvio rifiutato: scrittura in memoria non completata; spegni o usa Recovery",
+            "short": "Riavvio rifiutato: scrittura non completata"
         },
         "msg_settings_not_saved_opening_recovery": "Impostazioni non salvate; apertura di Recovery",
         "msg_settings_not_saved_powering_off": "Impostazioni non salvate; spegnimento",
-        "msg_storage_not_finished_opening_recovery": "Memoria non completata; apertura di Recovery",
-        "msg_storage_not_finished_powering_off": "Memoria non completata; spegnimento",
+        "msg_storage_not_finished_opening_recovery": {
+            "full": "Scrittura in memoria non completata; apertura di Recovery",
+            "short": "Scrittura non completata; Recovery"
+        },
+        "msg_storage_not_finished_powering_off": {
+            "full": "Scrittura in memoria non completata; spegnimento",
+            "short": "Scrittura non completata; spegnimento"
+        },
         "msg_recording_cancelled_opening_recovery": "Registrazione annullata; apertura di Recovery",
         "msg_recording_cancelled_powering_off": "Registrazione annullata; spegnimento",
         "msg_screenshot_not_finished_opening_recovery": "Schermata non completata; apertura di Recovery",
@@ -964,7 +973,7 @@
         },
         "msg_bode_restore_refused_check_gen_and_the": {
             "full": "Bode: ripristino rifiutato: controlla GEN e l'oscilloscopio",
-            "short": "Bode: ripristino rifiutato: controlla GEN e scope"
+            "short": "Bode: ripristino rifiutato: GEN e osc."
         },
         "msg_bode_closed_restoring_gen": "Bode chiuso: ripristino di GEN",
         "msg_bode_instrument_busy_restoring": "Bode: strumento occupato, ripristino",
@@ -1093,7 +1102,7 @@
             "short": "LIMITE NOMI DECODE"
         },
         "csv_cannot_check_decode_file_name": {
-            "full": "IMPOSSIBILE VERIFICARE IL NOME DECODE",
+            "full": "IMPOSSIBILE VERIFICARE IL NOME FILE DECODE",
             "short": "ERRORE NOME DECODE"
         },
         "csv_decode_csv_disk_full": {
@@ -1120,8 +1129,8 @@
         "csv_decode_csv_busy": "CSV DECODE OCCUPATO",
         "csv_fra_csv_no_points": "CSV FRA: NESSUN PUNTO",
         "csv_fra_csv_invalid_run": {
-            "full": "CSV FRA: ESECUZIONE NON VALIDA",
-            "short": "CSV FRA: SCANSIONE NON VALIDA"
+            "full": "CSV FRA: SCANSIONE NON VALIDA",
+            "short": "CSV FRA: SCANS. NON VALIDA"
         },
         "csv_cannot_create_fra_directory": {
             "full": "IMPOSSIBILE CREARE LA CARTELLA FRA",
@@ -1132,7 +1141,7 @@
             "short": "LIMITE NOMI FRA"
         },
         "csv_cannot_check_fra_file_name": {
-            "full": "IMPOSSIBILE VERIFICARE IL NOME FRA",
+            "full": "IMPOSSIBILE VERIFICARE IL NOME FILE FRA",
             "short": "ERRORE NOME FRA"
         },
         "csv_fra_csv_disk_full": "CSV FRA: DISCO PIENO",
@@ -1179,7 +1188,7 @@
         "msg_cannot_create_screenshots_directory": "IMPOSSIBILE CREARE LA CARTELLA DELLE SCHERMATE",
         "msg_cannot_check_screenshot_name": "IMPOSSIBILE VERIFICARE IL NOME DELLA SCHERMATA",
         "msg_cannot_create_screenshot_file": "IMPOSSIBILE CREARE IL FILE DELLA SCHERMATA",
-        "msg_screenshot_name_limit_reached": "LIMITE NOMI SCHERMATA RAGGIUNTO",
+        "msg_screenshot_name_limit_reached": "LIMITE NOMI SCHERMATE RAGGIUNTO",
         "msg_screenshot_cancelled": "SCHERMATA ANNULLATA",
         "msg_png_encoding_failed": "CODIFICA PNG NON RIUSCITA",
         "msg_screenshot_write_failed": "SCRITTURA DELLA SCHERMATA NON RIUSCITA",
@@ -1315,8 +1324,8 @@
         },
         "density_colors": "Colori",
         "density_mono": "Mono",
-        "channel_on_points": "On, {points} pti",
-        "channel_off_other_points": "Off, CH{channel} {points} pti",
+        "channel_on_points": "On, {points} pt",
+        "channel_off_other_points": "Off, CH{channel} {points} pt",
         "xy_needs_both": "X-Y richiede CH1 e CH2 attivi",
         "ch1_last_on": {
             "full": "CH1 è l'ultimo canale attivo",
@@ -1335,7 +1344,7 @@
         },
         "deep_higher_rate": {
             "full": "Frequenza di campionamento maggiore",
-            "short": "Più campionamento"
+            "short": "Camp. più veloce"
         },
         "deep_longer_record": {
             "full": "Registrazione più lunga",
@@ -1425,7 +1434,7 @@
         "trigger_video": "Video",
         "trigger_video_standard": "Standard",
         "trigger_video_event": "Sincronizza su",
-        "trigger_video_line": "Riga",
+        "trigger_video_line": "Linea",
         "trigger_video_pal": "PAL/SECAM",
         "trigger_video_ntsc": "NTSC",
         "trigger_video_any_field": "Qualsiasi campo",
@@ -1434,8 +1443,8 @@
         "trigger_video_any_line": "Qualsiasi riga",
         "trigger_less_than": "Minore di",
         "trigger_more_than": "Maggiore di",
-        "trigger_between": "Compreso",
-        "trigger_outside": "Esterno",
+        "trigger_between": "Tra",
+        "trigger_outside": "Fuori",
         "trigger_any": "Qualsiasi",
         "trigger_rising": "Salita",
         "trigger_falling": "Discesa",
@@ -1511,16 +1520,16 @@
             "full": "Nessuno: MENU per caricare",
             "short": "Nessuno: MENU carica"
         },
-        "awg_file_points": "{file}, {points} pti",
-        "awg_usb_points": "Dati USB, {points} pti",
+        "awg_file_points": "{file}, {points} pt",
+        "awg_usb_points": "Dati USB, {points} pt",
         "frequency_maximum": "{frequency} (max {maximum})",
         "frequency_clamped": {
             "full": "Frequenza limitata al massimo della forma",
             "short": "Freq. limitata al max"
         },
         "amplitude_clamped": {
-            "full": "Ampiezza limitata al limite della forma",
-            "short": "Ampl. limitata al limite"
+            "full": "Ampiezza ridotta al limite della forma",
+            "short": "Ampl. ridotta al limite"
         },
         "arbitrary_dac_codes": "Codici DAC",
         "arbitrary_dac_codes_detail": {
@@ -1572,8 +1581,8 @@
             "short": "Barra"
         },
         "meter_bar_unit": {
-            "full": "Unità della barra",
-            "short": "Unità barra"
+            "full": "Unità della scala della barra",
+            "short": "Unità scala"
         },
         "meter_relative": "Relativo",
         "hold_row": "Hold",
@@ -1649,7 +1658,7 @@
         "hold_notice_delayed": "HOLD: conto alla rovescia, poi una lettura",
         "hold_notice_stable": "HOLD: attende una lettura stabile",
         "hold_notice_auto": "HOLD auto salta V/A/F quasi zero",
-        "hold_notice_instant": "HOLD: la lettura al tasto",
+        "hold_notice_instant": "HOLD: lettura alla pressione del tasto",
         "dmm_command_function": "funzione",
         "dmm_command_key": "tasto",
         "dmm_command_range": "portata",
@@ -1689,7 +1698,7 @@
             "short": "errore: escursione rif. fuori 40..110"
         },
         "gain_failed_ground": {
-            "full": "errore: livello della punta fuori dal range dello zero",
+            "full": "errore: livello della punta fuori dall'intervallo di zero",
             "short": "errore: livello punta fuori zero"
         },
         "gain_failed_span": {
@@ -1717,8 +1726,8 @@
             "full": "ALLINEA GUADAGNO CANALI",
             "short": "ALLINEA GUADAGNO"
         },
-        "outcome_saved": "salvato",
-        "outcome_cancelled": "annullato",
+        "outcome_saved": "dati salvati",
+        "outcome_cancelled": "operazione annullata",
         "outcome_save_failed": {
             "full": "salvataggio fallito; mantenuto il precedente",
             "short": "salvataggio fallito; tenuto prec."
@@ -1756,7 +1765,7 @@
         "match_check_step": "Verifica {step}/{steps}",
         "interleave_offset_saved_at": "Offset interleave {offset} salvato ({mhz} MHz)",
         "interleave_not_quiet": {
-            "full": "Ingresso non quieto ({spread} codici): collega CH1 a massa",
+            "full": "Ingresso rumoroso ({spread} codici): collega CH1 a massa",
             "short": "Ingresso rumoroso ({spread}): CH1 a massa"
         },
         "interleave_clipped": {
@@ -1764,8 +1773,8 @@
             "short": "Limite ADC: CH1 a massa"
         },
         "interleave_out_of_range": {
-            "full": "Offset interleave fuori range: non salvato",
-            "short": "Offset fuori range"
+            "full": "Offset interleave fuori intervallo: non salvato",
+            "short": "Offset fuori interv."
         },
         "interleave_no_records": {
             "full": "Nessun record: offset interleave non salvato",
@@ -1776,8 +1785,8 @@
             "short": "Salvataggio offset fallito"
         },
         "interleave_cancelled": {
-            "full": "Offset interleave annullato",
-            "short": "Offset annullato"
+            "full": "Calibrazione offset interleave annullata",
+            "short": "Calib. offset annullata"
         },
         "interleave_interrupted": {
             "full": "Offset interleave interrotto: non salvato",
@@ -1808,7 +1817,7 @@
         },
         "confirm_power_off": "Spegni",
         "decoder_title": "DECODER",
-        "decode_view_wave": "Onda+Ann.",
+        "decode_view_wave": "Onda+Annot.",
         "decode_view_split": "Diviso",
         "decode_baud_applied": "{protocol} {baud} bd applicato ({valid} ok, {invalid} err.)",
         "decode_measuring_percent": "misura {percent}%",
@@ -1818,7 +1827,7 @@
             "short": "vel. incerta"
         },
         "decode_menu_measure": "MENU: misura",
-        "decode_hold_first": "Prima HOLD",
+        "decode_hold_first": "Premi prima HOLD",
         "decode_no_result": "nessun risultato",
         "decode_events_record": "{count} ev. #{record}",
         "decode_none_status": "nessuno: {status}",
@@ -1838,7 +1847,7 @@
         "decode_nothing_complete": "Nessuna decodifica completa da salvare\n{reason}",
         "decode_saving_csv": "Salvataggio CSV: {protocol} {count} ev., record {record}",
         "decode_csv_cancelled_shutdown": {
-            "full": "CSV DECODER ANNULLATO: SPEGNIMENTO",
+            "full": "CSV DECODIFICATO ANNULLATO: SPEGNIMENTO",
             "short": "CSV ANNULLATO: SPEGNIMENTO"
         },
         "bode_start": "Inizio",
@@ -1851,12 +1860,12 @@
         "bode_averages": "Medie",
         "bode_drive": "Eccitazione",
         "bode_custom_low": {
-            "full": "Codice basso personal.",
-            "short": "Cod. basso pers."
+            "full": "Codice basso utente",
+            "short": "Cod. basso ut."
         },
         "bode_custom_high": {
-            "full": "Codice alto personal.",
-            "short": "Cod. alto pers."
+            "full": "Codice alto utente",
+            "short": "Cod. alto ut."
         },
         "bode_run_sweep": {
             "full": "Avvia sweep",
@@ -1983,7 +1992,7 @@
         "session_mode_span": "{mode} {span}",
         "session_reading_percent": "Lettura {percent}%",
         "session_recording": "Registrazione {file}",
-        "session_failed": "Registro sessione fallito: {reason}",
+        "session_failed": "Registrazione sessione non riuscita: {reason}",
         "session_storage_full": {
             "full": "memoria piena",
             "short": "mem. piena"
@@ -2000,7 +2009,7 @@
         "screenshots_deleting": "Eliminazione immagini: {done}/{total}",
         "waveforms_cleared": "Forme d'onda eliminate: {done}/{total}",
         "waveforms_deleting": "Eliminazione forme d'onda: {done}/{total}",
-        "waveforms_cleanup_stopped": "Pulizia interrotta: {done}/{total} eliminate",
+        "waveforms_cleanup_stopped": "Pulizia forme d'onda interrotta: {done}/{total} eliminate",
         "waveform_no_space_csv": "Spazio libero insufficiente per {format}\nProva RAW.gz o un record più corto.",
         "waveform_no_space_raw": "Spazio libero insufficiente per {format}\nProva un record più corto.",
         "waveform_workspace_busy": "Area di lavoro {format} occupata",
@@ -2016,14 +2025,14 @@
         },
         "waveform_save_failed": {
             "full": "Salvataggio forma d'onda fallito / nessuna acquisizione completa",
-            "short": "Salvataggio fallito / no acquisiz."
+            "short": "Salvataggio fallito / nessuna acq."
         },
         "settings_saved_to": "Salvato: {file}",
         "unsaved_discarded": "Modifiche non salvate scartate. {result}",
         "result_ok": "OK",
         "result_fail": "FAIL",
         "result_pending": "in attesa",
-        "result_not_applicable": "N/A",
+        "result_not_applicable": "N/D",
         "preferences_applied": "Modo {mode}; Scope {scope}; GEN {generator}; DMM {meter}",
         "run_mode_exceeds_spec": "{mhz} MHz applicato (oltre le specifiche)",
         "run_mode_outcome_mhz": "{outcome}: {mhz} MHz",
@@ -2039,7 +2048,7 @@
         "midpoint_done": "Livello di trigger e pretrigger al 50%",
         "appearance_scheme": "Schema",
         "appearance_element": "Elemento",
-        "appearance_font": "Carattere",
+        "appearance_font": "Font",
         "appearance_style": "Stile",
         "appearance_reset_element": {
             "full": "Ripristina elemento",
@@ -2097,7 +2106,7 @@
         },
         "role_minimum_value": "Valore MIN",
         "role_maximum_value": "Valore MAX",
-        "role_average_value": "Valore AVG",
+        "role_average_value": "Valore medio",
         "role_range": "Portata / REL",
         "role_secondary": "Secondario",
         "role_range_mode": "AUTO / MANUAL",
@@ -2150,7 +2159,7 @@
             "full": "ERRORE DI CALIBRAZIONE",
             "short": "ERRORE CALIB."
         },
-        "status_roll_gap": "ROLL / BUCO",
+        "status_roll_gap": "ROLL / INTERRUZ.",
         "status_capture_overflow": {
             "full": "OVERFLOW ACQUISIZIONE",
             "short": "OVERFLOW ACQ."
@@ -2213,7 +2222,7 @@
         "controls_fft": "FFT",
         "controls_counter": {
             "full": "Frequenzimetro",
-            "short": "Frequenz."
+            "short": "Frequenzim."
         },
         "controls_section": "Sezione",
         "controls_trace": "Traccia",
@@ -2272,12 +2281,12 @@
             "short": "Cursore B f"
         },
         "controls_cursor_a_level": {
-            "full": "Cursore a livello",
-            "short": "Cursore a liv."
+            "full": "Livello cursore A",
+            "short": "Liv. cursore A"
         },
         "controls_cursor_b_level": {
-            "full": "Cursore b livello",
-            "short": "Cursore b liv."
+            "full": "Livello cursore B",
+            "short": "Liv. cursore B"
         },
         "controls_math_coupling": {
             "full": "Accoppiamento MATH",
@@ -2286,7 +2295,7 @@
         "controls_capture_reference": "Acquisisci riferimento CH{channel}",
         "controls_clear": {
             "full": "Cancella cronologia e riferimento",
-            "short": "Cancella cronologia"
+            "short": "Canc. cronologia e rif."
         },
         "controls_samples": "Campioni",
         "controls_interpolation": {
@@ -2304,11 +2313,8 @@
             "full": "FFT a velocità massima",
             "short": "FFT vel. massima"
         },
-        "controls_counter_source": "Contatore",
-        "controls_counter_average": {
-            "full": "Letture mediate",
-            "short": "Letture medie"
-        },
+        "controls_counter_source": "Frequenzimetro",
+        "controls_counter_average": "Letture mediate",
         "controls_counter_decimals": "Decimali",
         "controls_clock_correction": {
             "full": "Correzione del clock",
@@ -2366,7 +2372,7 @@
         "generator_applied_points": "Applicato {frequency}, {points} punti a {rate}",
         "generator_fixed": "Fissa",
         "generator_points": "{points} punti",
-        "meter_stale": "OBSOLETO",
+        "meter_stale": "NON AGG.",
         "meter_no_value": "NESSUN VALORE",
         "meter_invalid": "NON VALIDO",
         "meter_overload": "SOVRACCARICO",
@@ -2478,7 +2484,7 @@
         },
         "bode_rule_peak": {
             "full": "-3 dB: il più vicino per ciascun lato del picco",
-            "short": "-3 dB: il più vicino al picco"
+            "short": "-3 dB: più vicini per lato"
         },
         "bode_rule_margins": "Margini: il minore; -- nessuno applicabile",
         "bode_index_invalid": "#{index} non valido: {reason}",
@@ -2488,7 +2494,7 @@
         "decoder_notice_rs232": "Accoppiamento DC; riposo negativo, soglia vicino a 0 V",
         "decoder_notice_dmx": "250 kbaud 8N2; BREAK >= 88 us, MAB >= 8 us",
         "decoder_notice_rs485": "CH1 Data+, CH2 Data-, entrambi DC; riposo CH1 > CH2",
-        "decoder_notice_uart": "Baud: Up/Down velocità standard, Left/Right fine",
+        "decoder_notice_uart": "Baud: Up/Down velocità standard, Left/Right regolaz. fine",
         "decoder_notice_whole": "Decodifica l'intera registrazione mostrata",
         "decoder_view_annotations": {
             "full": "Onda + annotazioni",
@@ -2530,8 +2536,8 @@
         },
         "decoder_checksum": "Checksum",
         "decoder_id_length": {
-            "full": "Lunghezza per ID",
-            "short": "Lungh. per ID"
+            "full": "Lunghezza ID",
+            "short": "Lungh. ID"
         },
         "decoder_id_bytes": "ID {id} byte",
         "decoder_bit_rate": {
@@ -2621,16 +2627,16 @@
             "short": "Sorgente non calibrata"
         },
         "decode_threshold_outside": {
-            "full": "Soglia fuori dal campo della sorgente",
-            "short": "Soglia fuori campo"
+            "full": "Soglia fuori dall'intervallo della sorgente",
+            "short": "Soglia fuori interv."
         },
         "decode_channel_off": {
             "full": "Un canale sorgente è spento o non registrato",
             "short": "Canale sorgente spento"
         },
         "decode_bit_time": {
-            "full": "Tempo di bit fuori campo con questa Fs",
-            "short": "Tempo di bit fuori campo"
+            "full": "Tempo di bit fuori intervallo con questa Fs",
+            "short": "Tempo di bit fuori interv."
         },
         "decode_unsupported": {
             "full": "Non decodificato da questo firmware",
@@ -2644,10 +2650,7 @@
         "gain_cell": "Cella",
         "gain_step": "Passo",
         "gain_input": "Ingresso",
-        "gain_retry_ground_row": {
-            "full": "Punta a GND di nuovo",
-            "short": "Di nuovo a GND"
-        },
+        "gain_retry_ground_row": "Ripeti massa",
         "gain_ground": "Massa",
         "gain_reference_applied": {
             "full": "Riferimento applicato",
@@ -2665,7 +2668,7 @@
         },
         "gain_unstable": "Instabile",
         "gain_outside_zero": {
-            "full": "Fuori dal campo dello zero",
+            "full": "Fuori dall'intervallo di zero",
             "short": "Fuori zero"
         },
         "gain_phase_percent": "{phase} {percent}%",
@@ -2719,7 +2722,7 @@
         "match_pass_percent": "Passaggio {pass} {percent}%",
         "sample_rate_title": {
             "full": "FREQUENZA DI CAMPIONAMENTO",
-            "short": "CAMPIONAMENTO"
+            "short": "FREQ. CAMPION."
         },
         "frequency_title": "FREQUENZA",
         "frequency_draft": "Bozza",
