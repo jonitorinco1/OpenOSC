@@ -162,6 +162,6 @@ del nome di ciascuna lingua, così l'inglese e **Settings → Language** non dip
 Le altre bitmap, invariate, formano il pacchetto font del file `.OSC`. Recovery lo pubblica come
 `/openosc/FONTS/LNG-XXXXXXXX.FNT`, con il nome dato dal suo CRC-32, e il firmware usa il pacchetto con
 cui è stato compilato. Un aggiornamento dello schermo legge quei glifi tramite una piccola cache. Una
-lingua i cui testi ne usano qualcuno (ora cinese, russo e spagnolo) richiede il pacchetto; finché non è
+lingua i cui testi ne usano qualcuno (ora cinese, russo, spagnolo e italiano) richiede il pacchetto; finché non è
 disponibile, il firmware usa l'inglese. I test su host (`pio test -e native_ui`) esercitano i font
 versionati nel repository e la cache dei glifi.
