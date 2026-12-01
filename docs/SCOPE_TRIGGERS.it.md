@@ -70,15 +70,15 @@ campionamento effettiva (`ACQ:SRAT?`). Il più piccolo intervallo utilizzabile d
 - Un periodo di campionamento è circa 7,1 ns a 140 MS/s e 3,6 ns a 280 MS/s. La qualificazione richiede inoltre
   che il segnale attraversi i livelli configurati nei campioni osservati.
 - Il più lungo è la storia che l'acquisizione conserva prima del punto di trigger: almeno la parte di pretrigger
-  della registrazione, di più quando l'anello ha memoria libera o l'acquisizione ha atteso l'attraversamento.
-- Dopo un candidato scartato lo strumento è cieco fino all'armamento della acquisizione successiva: la fine della
+  della registrazione, di più quando il buffer circolare ha memoria libera o l'acquisizione ha atteso l'attraversamento.
+- Dopo un candidato scartato lo strumento è cieco fino all'armamento dell'acquisizione successiva: la fine della
   parte di post-trigger, la ricerca nella registrazione, il riavvio e il riempimento del pretrigger. Un runt raro tra
   impulsi normali frequenti viene catturato quando cade all'interno della registrazione di un'acquisizione attorno a un attraversamento
   del comparatore. Eventi più frequenti e una finestra di acquisizione più lunga aumentano la probabilità di osservarne uno.
 
 ## SCPI
 
-Ciascuna impostazione qui sotto accetta anche una interrogazione. Le impostazioni di tensione e di tempo accettano valori SI con unità opzionali.
+Ciascuna impostazione qui sotto accetta anche un'interrogazione. Le impostazioni di tensione e di tempo accettano valori SI con unità opzionali.
 
 | Comando | Valori |
 | --- | --- |

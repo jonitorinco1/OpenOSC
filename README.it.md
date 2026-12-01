@@ -19,7 +19,7 @@ una chiavetta USB.
 **Documentazione:** la [wiki](https://github.com/bve/OpenOSC/wiki) contiene una guida utente per ogni
 strumento, il riferimento SCPI, la risoluzione dei problemi e pagine per i contributori.
 
-> **Stato:** lavori in corso. Il ZT703S è il principale dispositivo di sviluppo e collaudo.
+> **Stato:** lavori in corso. Lo ZT703S è il principale dispositivo di sviluppo e collaudo.
 > **ZT706S:** non ne ho uno. Alcuni utenti lo usano, ma molte funzioni non sono state provate su questo modello.
 > **Cloni di ZT703S e ZT706S:** dovrebbero funzionare anch'essi: installare i file del modello su cui si basano.
 > Se qualcosa non funziona su un clone, [aprire una issue](https://github.com/bve/OpenOSC/issues/new/choose).
@@ -286,8 +286,8 @@ Acquisite su uno ZT703S con OpenOSC. Le schermate Bode riproducono una scansione
   0,6700 MΩ appare come 670,0 kΩ, 0,090 nF come 90 pF e 22,00 mF come 22000 µF. **Range** mostra
   il limite di portata del multimetro nella sua unità, quindi una lettura di 90 pF sulla portata 9,999 nF mostra
   `Range 9.999 nF` con la lettura in pF.
-- **Settings → Display → Reading digits size** imposta il layout della lettura digitale. **Normal** pone l'
-  unità a destra sulla stessa riga. **Large** (predefinito) la pone sopra le cifre sul bordo destro,
+- **Settings → Display → Reading digits size** imposta il layout della lettura digitale. **Normal** pone
+  l'unità a destra sulla stessa riga. **Large** (predefinito) la pone sopra le cifre sul bordo destro,
   lasciando tutta la larghezza alla lettura. MIN, MAX e AVG omettono l'unità quando tutti e tre usano
   l'unità della lettura principale. OL appare centrato senza unità.
 - **Settings → Display → DMM: remember function** (predefinito Off) fa sì che F1–F4 tornino all'ultima funzione
@@ -381,7 +381,7 @@ Acquisite su uno ZT703S con OpenOSC. Le schermate Bode riproducono una scansione
 - Le etichette sopra F1–F4 mostrano sempre che cosa fa ciascun tasto in quel momento; nei menu restano
   in basso, subito sopra i tasti
 - **Settings → Display → Left key in menus** ha come valore predefinito Back. Step seleziona la scelta precedente
-  oppure disattiva un interruttore. In un elenco di scelte aperto, Sinistra e Destra spostano di una voce senza ritorno a capo.
+  oppure disattiva un interruttore. In un elenco di scelte aperto, Sinistra e Destra spostano di una voce, senza ricominciare dall'inizio o dalla fine dell'elenco.
   F4 torna indietro o annulla una modifica.
 - **Settings → Display → Menu contrast** ha come valore predefinito Theme. High contrast dà ai menu sfondi neri,
   testo bianco e un'evidenziazione della selezione distinta su tutti gli strumenti.
@@ -507,7 +507,7 @@ si ricollega quando si torna al menu di Recovery.
 Usare `python3 scripts/scpi_flash.py <CDC port> <file.OSC>` con pyserial per aggiornare un dispositivo OpenOSC
 in esecuzione via USB. Lo script verifica la presenza di firmware e Recovery compatibili prima di trasferire il pacchetto,
 poi verifica dimensione e CRC-32 di quanto caricato. Recovery installa il pacchetto e avvia il firmware
-senza pressione di tasti. Lo script verifica che ritorni lo stesso dispositivo e riporta la versione presente nel
+senza pressione di tasti. Lo script verifica che si ripresenti lo stesso dispositivo e che indichi la versione contenuta nel
 pacchetto. Recovery mostra un errore sullo strumento se l'installazione fallisce. Eseguire una volta il passo 1 per aggiornare
 Recovery se lo script lo richiede.
 
@@ -623,7 +623,7 @@ Per il codice sorgente, vedere le pagine per i contributori nella wiki:
 OpenOSC è distribuito con la licenza [GNU General Public License v3.0](LICENSE).
 
 Tutti i nomi di prodotto e i marchi appartengono ai rispettivi proprietari. Questo progetto non è
-affiliato né approvato dal produttore del dispositivo.
+affiliato al produttore del dispositivo né da esso approvato.
 
 ## Sostieni il progetto
 
@@ -646,7 +646,7 @@ mie build dual-boot fatte per divertimento su [OpenOSC-RetroGo](https://github.c
 
 OpenOSC attualmente supporta lo ZT703S e lo ZT706S, e posso portarlo su altri dispositivi. Un porting richiede
 il dispositivo sul mio banco: occorre ricostruire il circuito della scheda, identificarne le periferiche e collaudare ogni funzione
-su hardware reale. Se vorresti OpenOSC su un altro oscilloscopio o multimetro, ti sarei
+su hardware reale. Se vuoi OpenOSC su un altro oscilloscopio o multimetro, ti sarei
 grato se potessi inviarmi un esemplare da studiare. Per favore, contattami prima nelle
 [Discussions](https://github.com/bve/OpenOSC/discussions), così possiamo valutare il dispositivo e
 concordare la spedizione.

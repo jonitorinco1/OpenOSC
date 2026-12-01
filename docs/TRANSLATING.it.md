@@ -94,7 +94,7 @@ interfacce esterne o agli elenchi a larghezza fissa:
    e quelli identici all'inglese.
 4. Esegui `python3 scripts/build_fonts.py` per aggiungere ai font i caratteri della lingua. Richiede
    l'accesso alla rete una sola volta (i sorgenti sono fissati da URL e SHA-256 e messi in cache in
-   `build/fonts/`), Python `fontTools` e Node.js per `lv_font_conv`. Le scritture oltre latino,
+   `build/fonts/`), Python `fontTools` e Node.js per `lv_font_conv`. Le scritture diverse da latino,
    cirillico e CJK richiedono in `config/fonts.json` un font sorgente con quei glifi.
 5. Compila entrambi i modelli e controlla l'uso della flash (`pio run`). Il firmware conserva i testi di
    ogni lingua. Le bitmap dei glifi che una lingua aggiunge oltre all'inglese vanno nel pacchetto font
@@ -131,7 +131,7 @@ Il contratto di layout che i componenti seguono (`ui::TextFit` in
   funzione mantengono quattro zone uguali. Un breadcrumb di Settings mantiene la pagina corrente e
   sostituisce le pagine esterne con "…". Gli avvisi occupano due righe, nel font condensato se
   necessario; uno più lungo cresce verso l'alto fino alla barra di stato. L'avviso di un pannello
-  occupa fino a tre righe e le sue righe scendono.
+  occupa fino a tre righe e le righe del pannello scendono.
 - I grafici, la vista di Bode e la tabella del decodificatore mantengono la propria geometria. Le loro
   etichette usano versioni più brevi.
 
@@ -146,16 +146,16 @@ i buffer che hanno dovuto accorciare un testo formattato.
 | --- | --- | --- |
 | `ui_11c`, `ui_12`, `ui_14`, `ui_24` (IBM Plex Sans) | Testo dell'interfaccia | ASCII, simboli, lettere latine e cirilliche delle localizzazioni |
 | `mono_12`, `mono_14`, `mono_24` (Noto Sans Mono) | Valori e tabelle | Lo stesso insieme |
-| `cjk_12`, `cjk_14`, `cjk_24` (Noto Sans SC) | Fallback dei caratteri sopra | Gli ideogrammi e la punteggiatura CJK delle localizzazioni |
+| `cjk_12`, `cjk_14`, `cjk_24` (Noto Sans SC) | Fallback dei font sopra | Gli ideogrammi e la punteggiatura CJK delle localizzazioni |
 | `arrows_12` | Freccia in giù del menu prima di `cjk_12` | U+2193 |
 
-Ogni carattere mantiene l'altezza di riga e la linea di base del proprio set ASCII, così i layout
+Ogni font mantiene l'altezza di riga e la linea di base del proprio set ASCII, così i layout
 inglesi non si spostano. Tutti i font sono a 4 bit per pixel. `cjk_24` è compresso con RLE
 (`LV_USE_FONT_COMPRESSED`). I sottoinsiemi da 12 e 14 px restano non compressi perché ogni menu li
 disegna. Le licenze dei font (SIL Open Font License 1.1) si trovano accanto ai font in
 `src/ui/fonts/`.
 
-La build del firmware divide i caratteri localizzati (`ui_*`, `mono_*` e `cjk_*`) con
+La build del firmware divide i font localizzati (`ui_*`, `mono_*` e `cjk_*`) con
 `scripts/font_pack.py`. Il firmware conserva le metriche di ogni glifo, le mappe dei caratteri e le
 metriche di riga, e le bitmap di ASCII, dei simboli predefiniti, di ogni carattere dei testi inglesi e
 del nome di ciascuna lingua, così l'inglese e **Settings → Language** non dipendono mai dal pacchetto.
@@ -163,5 +163,5 @@ Le altre bitmap, invariate, formano il pacchetto font del file `.OSC`. Recovery 
 `/openosc/FONTS/LNG-XXXXXXXX.FNT`, con il nome dato dal suo CRC-32, e il firmware usa il pacchetto con
 cui è stato compilato. Un aggiornamento dello schermo legge quei glifi tramite una piccola cache. Una
 lingua i cui testi ne usano qualcuno (ora cinese, russo, spagnolo e italiano) richiede il pacchetto; finché non è
-disponibile, il firmware usa l'inglese. I test su host (`pio test -e native_ui`) esercitano i font
+disponibile, il firmware usa l'inglese. I test su host (`pio test -e native_ui`) verificano i font
 versionati nel repository e la cache dei glifi.

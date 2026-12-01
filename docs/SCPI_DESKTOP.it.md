@@ -46,8 +46,7 @@ accettate, risposte mancanti, transazioni interrotte, errori DMA, richieste di s
 byte di uscita dello stream, byte di uscita dello scambio legacy, byte di ingresso SCPI,
 fallback di velocità, nuovi tentativi di richiesta completa, sessioni SCPI interrotte,
 richieste mancanti dalla cache delle risposte del modulo, stream salvati per un nuovo
-tentativo dopo un cambio di velocità, e conferme richieste a 500 kbaud prima della
-riproduzione. I contatori si accumulano dall'avvio dello strumento.
+tentativo dopo un cambio di velocità, e conferme richieste a 500 kbaud prima della ritrasmissione. I contatori si accumulano dall'avvio dello strumento.
 
 ## Query raggruppate dell'oscilloscopio
 
@@ -67,7 +66,7 @@ Leggere le impostazioni video separatamente con `TRIG:VID:STAN?`, `TRIG:VID:SYNC
 
 `SYST:PAR ON` serve l'oscilloscopio, il DMM e il generatore in un'unica sessione. La
 modalità è disattivata per impostazione predefinita e si disattiva di nuovo con
-`SYST:PAR OFF`. `SYST:PAR?` legge `1` oppure `0`. Un dispositivo che non può accettare
+`SYST:PAR OFF`. `SYST:PAR?` restituisce `1` oppure `0`. Un dispositivo che non può accettare
 la modifica risponde `-221` e mantiene il proprio stato. Disattivarla quando è già
 disattivata è sempre accettato.
 
@@ -90,7 +89,7 @@ quell'identità (`DS1052` o `XDM1041`) e i comandi senza prefisso continuano a s
 Una nuova sessione sullo stesso dispositivo ottiene lo stesso profilo. Con la modalità
 parallela attiva, `SYST:MODE` cambia solo la schermata e mantiene la sessione. Dopo
 `SYST:PAR OFF` il profilo torna a seguire la misura selezionata. Se tale misura
-differisce dal profilo, la sessione si riavvia come dopo `SYST:MODE`. Sul ZT703S,
+differisce dal profilo, la sessione si riavvia come dopo `SYST:MODE`. Sullo ZT703S,
 attivare la modalità parallela dal profilo DMM può anche causare una nuova
 enumerazione USB mentre l'oscilloscopio si accende. Dopo la riconnessione, controllare
 `SYST:PAR?` prima di inviare di nuovo il comando.
@@ -159,8 +158,7 @@ e la coda degli errori segnala `-230`. Senza un giunto manuale, `CJUN?` risponde
 e la coda degli errori segnala `-230`.
 
 Il giunto di misura ha un proprio intervallo. Il tipo B copre approssimativamente da 250 a 1820 °C,
-e le curve dei tipi N e T iniziano a circa -250 °C. Gli ingressi oltre l'intervallo di
-tensione approssimato segnalano overload. Le versioni del firmware con il solo tipo K usano
+e le curve dei tipi N e T iniziano a circa -250 °C. Gli ingressi oltre l'intervallo di tensione coperto dalla curva interpolata segnalano overload. Le versioni del firmware con il solo tipo K usano
 la curva K quando caricano un file di impostazioni da una versione più recente.
 
 ## File
@@ -177,8 +175,7 @@ terminato da LF. La lunghezza del blocco è la lunghezza del file in byte.
 eliminazione per verificarne l'esito.
 
 Le cartelle supportate sono `SCREENSHOTS`, `LOGS`, `CAPTURES`, `DECODE` e
-`FRA` in `/openosc`. I file ancora in scrittura restano nascosti finché lo
-scrittore non ne conferma il salvataggio. I trasferimenti di file mantengono un lettore
+`FRA` in `/openosc`. I file ancora in scrittura restano nascosti finché il processo di scrittura non ne conferma il salvataggio. I trasferimenti di file mantengono un lettore
 fino al termine o all'annullamento del trasferimento. L'eliminazione di un file in uso
 restituisce `-221`.
 
@@ -376,5 +373,5 @@ DEC:RES?
 | `SYST:DISP:TIM[?]` | Secondi, 0 (disattivato), 30, 60 o 120 |
 | `SYST:DISP:DIM[?]` | Percentuale della luminosità massima, 0, 5, 10, 15, 20 o 25 |
 
-Questi comandi impostano gli stessi valori del menu delle impostazioni locali. Un host USB mantiene
+Questi comandi impostano gli stessi valori del menu delle impostazioni sullo strumento. Un host USB mantiene
 sospesi l'attenuazione per inattività e lo spegnimento automatico.

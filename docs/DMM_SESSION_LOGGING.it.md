@@ -77,7 +77,7 @@ delle sue letture.
   con sé stessa come riferimento (trigger `deviation`). Un record termina dove inizia il successivo. Un picco appare come un breve record a sé stante,
   seguito da un altro record `deviation` quando la lettura ritorna.
 - **A zero e vicino a zero.** Una percentuale di una lettura vicina a zero sarebbe più stretta di una cifra, quindi lì si
-  applica il minimo di 5 cifre. Con ultima cifra di 1 mV e un riferimento di 0,000 V, le letture da −0,005 a
+  applica il minimo di 5 conteggi. Con ultima cifra di 1 mV e un riferimento di 0,000 V, le letture da −0,005 a
   0,005 V restano nel record e 0,006 V apre il successivo.
 - **Letture senza valore.** OL, una lettura vuota, l'HOLD del multimetro stesso o un'altra funzione chiudono un
   record di valore e aprono un record di quello stato (trigger `state`). Le letture con lo stesso stato vi si aggiungono.
@@ -146,7 +146,7 @@ Una sessione di temperatura aggiunge alla riga `function` il tipo di termocoppia
 `# function=temperature_k,quantity=temperature,unit=degC,dmm_relative=0,board=ZT703S,thermocouple=J`.
 La chiave `function` resta `temperature_k` per ogni tipo; la curva è in `thermocouple=`. Le altre
 funzioni, e una temperatura che il multimetro riporta da sé, non hanno la chiave `thermocouple=`. Nemmeno un file di un
-firmware precedente la ha: è stato registrato con il tipo K.
+firmware precedente l'ha: è stato registrato con il tipo K.
 
 | Colonna | Significato |
 | --- | --- |

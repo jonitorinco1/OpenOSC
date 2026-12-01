@@ -119,7 +119,7 @@ Quando una pagina ospitata si collega al modulo, il browser può richiedere l'ac
 
 ## Programmatore Wireless SWD
 
-OpenOCD e GDB possono fermare e riavviare la CPU, leggere e scrivere memoria e registri, impostare breakpoint, eseguire il reset dell'STM32 tramite SWD e programmare e verificare la flash. Scollegare qualsiasi sonda di debug cablata separata prima di abilitare il companion.
+OpenOCD e GDB possono arrestare la CPU e riprenderne l'esecuzione, leggere e scrivere memoria e registri, impostare breakpoint, eseguire il reset dell'STM32 tramite SWD e programmare e verificare la flash. Scollegare qualsiasi sonda di debug cablata separata prima di abilitare il companion.
 
 1. Premere **HOLD** se è in corso un'acquisizione dell'oscilloscopio. Svegliare il companion in **Settings → Wireless Module**, attivare il Wi-Fi o abilitare **Bluetooth LE**, poi selezionare **Wireless SWD**. Lo strumento cede GPIO4/SWCLK e GPIO3/SWDIO alla sonda. In Development Mode, l'amministrazione web può anche avviare la sonda quando il collegamento GPIO è disconnesso. SCPI e amministrazione web sono sospesi finché SWD possiede i pin.
 2. Usare OpenOCD con il backend **CMSIS-DAP TCP**. OpenOCD 0.12.0 standard è precedente a questo backend. Per un controllo della connessione in sola lettura via Wi-Fi, usare l'indirizzo mostrato sullo strumento:
@@ -130,7 +130,7 @@ OpenOCD e GDB possono fermare e riavviare la CPU, leggere e scrivere memoria e r
 
    Il Wi-Fi resta in ascolto sulla porta TCP 4441 solo mentre SWD è abilitato. Il listener accetta qualsiasi host in grado di raggiungerlo sulla rete attiva. La modalità AP usa la password WPA2 già esistente del companion per collegarsi alla rete.
 
-3. Per il Bluetooth, usare il nome pubblicizzato o l'indirizzo e la dipendenza Bleak indicata sopra. Completare il normale abbinamento Bluetooth se richiesto. Dopo che il bridge segnala di essere pronto, eseguire OpenOCD in un altro terminale.
+3. Per il Bluetooth, usare il nome annunciato o l'indirizzo e la dipendenza Bleak indicata sopra. Completare il normale abbinamento Bluetooth se richiesto. Dopo che il bridge segnala di essere pronto, eseguire OpenOCD in un altro terminale.
 
    ```sh
    python src/esp32c3/swd_probe.py --ble OpenOSC-xxxxxx
@@ -165,7 +165,7 @@ Dopo un aggiornamento dell'app o una sessione Wireless SWD, l'amministrazione we
 
 Le build di Recovery più vecchie devono essere aggiornate prima che il browser possa proseguire un caricamento dell'applicazione sulla stessa rete. Su un'installazione più vecchia con un Recovery raggiungibile, usare una volta la sua pagina di caricamento esistente per installare l'attuale firmware companion, quindi aggiornare Recovery dalla nuova pagina di amministrazione.
 
-Usare l'indirizzo IPv4 per aggiornare un modulo il cui Recovery installato non pubblicizza ancora `openosc.local`. Dopo l'aggiornamento di entrambe le immagini, il nome host funziona anche durante il passaggio da applicazione a Recovery.
+Usare l'indirizzo IPv4 per aggiornare un modulo il cui Recovery installato non annuncia ancora `openosc.local`. Dopo l'aggiornamento di entrambe le immagini, il nome host funziona anche durante il passaggio da applicazione a Recovery.
 
 Il watchdog del bootloader ESP-IDF copre l'avvio. Un watchdog di task di otto secondi copre il ciclo principale, il servizio di debug e i caricamenti del firmware. Se un'immagine appena installata si resetta prima di completare il proprio controllo di avvio, il bootloader torna a Recovery.
 
