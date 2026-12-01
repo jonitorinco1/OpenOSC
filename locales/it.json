@@ -2170,7 +2170,7 @@
         "zoom_later_earlier": "dopo/prima",
         "zoom_all": "tutto",
         "scale_of": "Scala {channel}",
-        "next_scale": "{scale} successiva",
+        "next_scale": "Succ. {scale}",
         "card_position": "Posizione",
         "card_trigger": "Trigger",
         "card_rise_fall": "Salita/Discesa",
