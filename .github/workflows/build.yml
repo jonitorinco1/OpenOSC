@@ -13,7 +13,7 @@ concurrency:
 
 jobs:
   build:
-    if: github.repository == 'bve/OpenOSC'
+    if: github.repository == 'bve/OpenOSC' || github.repository == 'jonitorinco1/OpenOSC'
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:

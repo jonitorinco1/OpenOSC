@@ -67,7 +67,7 @@ class Repository(unittest.TestCase):
         self.assertEqual(i18n.render(locales)[:2], i18n.render(i18n.load())[:2])
 
     def test_english_first_and_languages(self):
-        self.assertEqual(["en", "zh-CN", "ru", "es"], [l.code for l in i18n.load()])  # The supported languages, in menu order.
+        self.assertEqual(["en", "zh-CN", "ru", "es", "it"], [l.code for l in i18n.load()])  # The supported languages, in menu order.
 
 
 class Validation(unittest.TestCase):

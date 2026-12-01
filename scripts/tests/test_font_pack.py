@@ -101,7 +101,7 @@ class Generated(unittest.TestCase):
         header = (self.output / "font_pack.hpp").read_text(encoding="utf-8")
         self.assertIn(f"PackCrc = 0x{zlib.crc32(self.data):08X}U;", header)
         self.assertIn(f"PackBytes = {len(self.data)}U;", header)
-        self.assertEqual(re.findall(r'\{"([\w-]+)", \{', header), ["zh-CN", "ru", "es"]) # English needs no pack.
+        self.assertEqual(re.findall(r'\{"([\w-]+)", \{', header), ["zh-CN", "ru", "es", "it"]) # English needs no pack.
 
     def test_legacy_pack_format(self):
         cjk = self.faces[:3]
