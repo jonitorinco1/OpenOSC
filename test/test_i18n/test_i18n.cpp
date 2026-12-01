@@ -13,11 +13,11 @@ void tearDown() { i18n::select(i18n::English); }
 
 void test_languages_are_registered_in_their_own_names() {
     // locales/languages.json ships exactly these languages, in this menu order.
-    const char *const codes[] = {"en", "zh-CN", "ru", "es"};
-    const char *const names[] = {"English", "简体中文", "Русский", "Español"};
-    TEST_ASSERT_EQUAL_UINT(4, i18n::GeneratedLanguageCount);
+    const char *const codes[] = {"en", "zh-CN", "ru", "es", "it"};
+    const char *const names[] = {"English", "简体中文", "Русский", "Español", "Italiano"};
+    TEST_ASSERT_EQUAL_UINT(5, i18n::GeneratedLanguageCount);
     TEST_ASSERT_EQUAL_UINT(i18n::LanguageCount, i18n::languageCount());
-    for (uint8_t l = 0; l < 4; ++l) {
+    for (uint8_t l = 0; l < 5; ++l) {
         TEST_ASSERT_EQUAL_STRING(codes[l], i18n::code(l));
         TEST_ASSERT_EQUAL_STRING(names[l], i18n::nativeName(l));
         TEST_ASSERT_EQUAL_UINT8(l, i18n::find(codes[l]));
