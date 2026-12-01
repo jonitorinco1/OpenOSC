@@ -364,11 +364,11 @@ Acquisite su uno ZT703S con OpenOSC. Le schermate Bode riproducono una scansione
 
 **Interfaccia e file**
 
-- Interfaccia utente basata su LVGL in inglese, cinese semplificato, russo e spagnolo. Sceglierla in
+- Interfaccia utente basata su LVGL in inglese, cinese semplificato, russo, spagnolo e italiano. Sceglierla in
   **Settings → Language**; si applica subito e viene salvata con le impostazioni. Recovery resta
   in inglese. [Traduzione di OpenOSC](docs/TRANSLATING.it.md)
 - L'inglese è integrato nel firmware, insieme al nome proprio di ogni lingua in
-  **Settings → Language**. Gli altri glifi di cinese semplificato, russo e spagnolo (cirillico,
+  **Settings → Language**. Gli altri glifi di cinese semplificato, russo, spagnolo e italiano (cirillico,
   lettere accentate, ideogrammi) formano un pacchetto di font nel `.OSC` del firmware. Recovery lo installa in
   `/openosc/FONTS/LNG-XXXXXXXX.FNT` sull'unità di archiviazione. Se è selezionata una di queste lingue e il
   pacchetto non è disponibile, il firmware usa l'inglese e mostra un avviso. Reinstallare il `.OSC` del firmware
@@ -514,7 +514,7 @@ Recovery se lo script lo richiede.
 Recovery verifica il modello della scheda, il CRC e la tabella dei vettori dell'immagine prima di cancellare qualsiasi cosa.
 Un'immagine per un altro modello viene rifiutata. Gli aggiornamenti successivi del firmware principale usano solo il passo 2.
 
-Il file `.OSC` contiene anche il pacchetto di font di cinese, russo e spagnolo. Recovery verifica entrambe le parti, copia il pacchetto in
+Il file `.OSC` contiene anche il pacchetto di font di cinese, russo, spagnolo e italiano. Recovery verifica entrambe le parti, copia il pacchetto in
 `/openosc/FONTS/` e lo verifica lì prima di cancellare il firmware. Dopo un'installazione riuscita,
 Recovery rimuove il pacchetto del firmware precedente. La copia richiede circa 220 KiB di spazio libero
 sull'unità. Se tale spazio è suddiviso in molti piccoli frammenti, Recovery si ferma con
@@ -531,8 +531,8 @@ Se un aggiornamento si interrompe, riavviarlo. Recovery riusa una copia verifica
 > pacchetto solo cinese, e le immagini `.bin` grezze.
 
 Dopo **FORMAT EXTERNAL DISK** in Recovery (o la formattazione dell'unità su un computer), il pacchetto di font
-sparisce insieme agli altri file. Il firmware parte in inglese e mostra un avviso quando era selezionato cinese, russo
-o spagnolo. Reinstallare il `.OSC` del firmware in Recovery per ripristinare il pacchetto.
+sparisce insieme agli altri file. Il firmware parte in inglese e mostra un avviso quando era selezionato cinese, russo,
+spagnolo o italiano. Reinstallare il `.OSC` del firmware in Recovery per ripristinare il pacchetto.
 
 ### Tornare al firmware originale
 
@@ -580,7 +580,7 @@ File di output STM32:
 | ZT706S | `.pio/build/zt706s_recovery/OpenOSC-Recovery-ZT706S.ZTK` | `.pio/build/zt706s_firmware/OpenOSC-Firmware-ZT706S.OSC` |
 
 Ogni cartella di build contiene anche `firmware.bin`. Per gli ambienti firmware, questo `.bin`
-ha un marcatore della scheda e Recovery accetta anche quello. Dopo un'installazione da `.bin`, cinese, russo e spagnolo
+ha un marcatore della scheda e Recovery accetta anche quello. Dopo un'installazione da `.bin`, cinese, russo, spagnolo e italiano
 usano il pacchetto di font corrispondente già presente sull'unità.
 
 La build del firmware mantiene nel firmware le metriche dei font localizzati (`src/ui/fonts/`) e le bitmap necessarie
